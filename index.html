@@ -9,12 +9,10 @@
 <body>
 <main>
   <h1>DOCX to PDF</h1>
-  <p class="sub">Each Word file becomes its own PDF. Files never leave your browser.</p>
-
   <label id="drop" class="drop" tabindex="0">
     <input id="picker" type="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple hidden>
     <strong>Drop .docx files here</strong>
-    <span>or click to choose, or paste with Ctrl+V</span>
+    <span>or click to choose or paste</span>
   </label>
 
   <ul id="list" class="list" aria-live="polite"></ul>
@@ -24,7 +22,6 @@
     <button id="btnClear" type="button">Clear all</button>
   </div>
 
-  <p class="note">Tip: for the closest match to Word, open the file in Word and use Save As → PDF. This tool is a quick, free alternative; fonts missing from your computer are substituted, and the PDF pages are images (text can’t be selected).</p>
 </main>
 
 <div id="stage" class="stage" aria-hidden="true"></div>
